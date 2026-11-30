@@ -8,7 +8,6 @@ Static website for M Designs, hosted on GitHub Pages at **https://m-designs.uk**
 | `index.html` | Home page |
 | `services.html` | Services |
 | `pricing.html` | Pricing |
-| `work.html` | Work |
 | `contact.html` | Contact and FAQ |
 | `styles.css` | All styling. Colours and font are set at the top (section 1). |
 | `script.js` | Mobile menu and footer year |
