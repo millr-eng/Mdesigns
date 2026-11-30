@@ -602,3 +602,19 @@ details p { margin: 10px 0 0; color: var(--muted); }
     .contactbox,
     .card { padding: 24px; }
 }
+
+
+/* ===== 16. PRICING ===== */
+
+/* Small label under each service title, e.g. "Quoted per drawing" */
+.quote-tag {
+    display: inline-block;
+    margin: 0 0 12px !important;
+    padding: 4px 12px;
+    border-radius: 50px;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    color: var(--copper) !important;
+    font-size: .8rem !important;
+    font-weight: 600;
+}
